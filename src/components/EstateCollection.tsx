@@ -8,7 +8,7 @@ import EstateCard from "./EstateCard";
 import ResidencyAssistant from "./ResidencyAssistant";
 
 const EstateCollection = () => {
-  const { language, t } = useLanguage();
+  const { t } = useLanguage();
   const [filter, setFilter] = useState<"all" | "heritage" | "seaside">("all");
   const [selectedEstate, setSelectedEstate] = useState<Estate | null>(null);
   const [isAssistantOpen, setIsAssistantOpen] = useState(false);
@@ -85,6 +85,7 @@ const EstateCollection = () => {
 
       {/* Residency Assistant Slide-over */}
       <ResidencyAssistant 
+        key={String(isAssistantOpen)}
         isOpen={isAssistantOpen} 
         onClose={() => setIsAssistantOpen(false)} 
         estate={selectedEstate}

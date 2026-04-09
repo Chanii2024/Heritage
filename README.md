@@ -3,30 +3,8 @@
 <td style="border: none !important; background: transparent !important; vertical-align: middle;">
 
 <svg width="120" height="120" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <style>
-    :root { --stroke-color: #2c4a4a; --text-color: #333333; }
-    @media (prefers-color-scheme: dark) {
-      :root { --stroke-color: #ffffff; --text-color: #f9f4f2; }
-    }
-    @keyframes draw {
-      to { stroke-dashoffset: 0; }
-    }
-    .anim-path {
-      stroke-dasharray: 400;
-      stroke-dashoffset: 400;
-      animation: draw 3s cubic-bezier(0.19, 1, 0.22, 1) forwards;
-    }
-    .fade-in {
-      opacity: 0;
-      animation: fadeIn 2s ease-out forwards;
-      animation-delay: 1s;
-    }
-    @keyframes fadeIn {
-      to { opacity: 1; }
-    }
-  </style>
-  <path d="M20 20 H80 V80 H20 Z" stroke="var(--stroke-color)" stroke-width="0.5" class="anim-path" />
-  <path d="M35 35V65M65 35V65M35 50H65" stroke="var(--text-color)" stroke-width="2.5" class="fade-in" />
+  <path d="M20 20 H80 V80 H20 Z" stroke="#2c4a4a" stroke-width="0.5" fill="none" />
+  <path d="M35 35V65M65 35V65M35 50H65" stroke="#2c4a4a" stroke-width="2.5" fill="none" />
 </svg>
 
 </td>

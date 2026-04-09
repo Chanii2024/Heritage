@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, ArrowRight, ArrowLeft, CheckCircle2, MapPin, Key, Sparkles } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
@@ -17,9 +17,6 @@ const ResidencyAssistant = ({ isOpen, onClose, estate }: ResidencyAssistantProps
   const [step, setStep] = useState(1);
   const totalSteps = 3;
 
-  useEffect(() => {
-    if (isOpen) setStep(1);
-  }, [isOpen]);
 
   if (!estate) return null;
 
@@ -124,7 +121,7 @@ const ResidencyAssistant = ({ isOpen, onClose, estate }: ResidencyAssistantProps
                   </div>
 
                   <p className="text-sm text-charcoal/60 leading-relaxed font-serif italic">
-                    "{steps[step-1].description}"
+                    &quot;{steps[step-1].description}&quot;
                   </p>
 
                   <div className="space-y-4 pt-4 border-t border-antique-teal/10">

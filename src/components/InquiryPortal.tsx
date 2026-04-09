@@ -108,7 +108,7 @@ const InquiryPortal = () => {
       showToast(t.contact.success, "success");
       setFormData({ name: "", email: "", phone: "", message: "" });
       setErrors({});
-    } catch (err) {
+    } catch {
       showToast(t.contact.failure, "error");
     } finally {
       setIsSubmitting(false);
@@ -214,7 +214,7 @@ const InquiryPortal = () => {
                   {t.contact.labels.phone}
                 </label>
                 {errors.phone && (
-                  <motion.p initial={{ opacity: 0 }} animate={{ Municipality: 0, opacity: 1 }} className="absolute -bottom-6 left-0 text-[8px] font-bold text-dusty-rose uppercase tracking-widest">{errors.phone}</motion.p>
+                  <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="absolute -bottom-6 left-0 text-[8px] font-bold text-dusty-rose uppercase tracking-widest">{errors.phone}</motion.p>
                 )}
               </div>
 
