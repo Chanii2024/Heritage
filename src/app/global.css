@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+/* 
+ * TAILWIND V4 CONFIGURATION 
+ * Note: IDE warnings for @theme are normal in v4.
+ */
+@theme {
+  --color-bone: #f9f4f2;
+  --color-charcoal: #333333;
+  --color-antique-teal: #2c4a4a;
+  --color-dusty-rose: #ddb7b1;
+  --font-serif: var(--font-playfair), serif;
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+}
+/* Visual Removal of Scrollbar */
+::-webkit-scrollbar {
+  display: none;
+}
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* 
+ * ROOT STABILIZATION
+ */
+:root {
+  --bone: #f9f4f2;
+  --charcoal: #333333;
+  --antique-teal: #2c4a4a;
+  --dusty-rose: #ddb7b1;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  background-color: var(--bone);
+  color: var(--charcoal);
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Base Component Classes */
+.glass-morphism {
+  background: rgba(249, 244, 242, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(44, 74, 74, 0.08); /* Soft Teal Border */
+}
+
+.architect-arch {
+  border-top-left-radius: 1000px;
+  border-top-right-radius: 1000px;
+  border: 1px solid rgba(44, 74, 74, 0.08);
+}
+
+.text-editorial {
+  font-family: var(--font-serif);
+  letter-spacing: -0.02em;
+}
+
+.bg-soft {
+  background-color: var(--dusty-rose);
+}
+
+/* Utility for section scroll margin */
+.section-anchor {
+  scroll-margin-top: 6rem;
+}
